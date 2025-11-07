@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+      <script src="/tarteaucitron.js/tarteaucitron.min.js"></script>
+    <script>
+      tarteaucitron.init({
+        privacyUrl: "" /* URL de la politique de confidentialité */,
+        hashtag: "#tarteaucitron" /* Permet d'ouvrir le panneau via l’URL */,
+        highPrivacy: true /* Mode de consentement explicite */,
+        handleBrowserDNTRequest: false,
+        removeCredit: true,
+        moreInfoLink: true,
+        useExternalCss: false,
+        readmoreLink: "",
+      });
+      (tarteaucitron.job = tarteaucitron.job || []).push('youtube');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vidéo RGPD</title>
+  </head>
+  <body>
+    <h1>Intégration d'une vidéo YouTube</h1>
+  <div class="youtube_player" data-videoID="2vlHvy5w6I0" data-width="560" data-height="315"></div> 
+  </body>
+</html>
+
